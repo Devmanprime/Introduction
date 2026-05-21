@@ -1,10 +1,10 @@
 # Introduction
 
-It's a work in progress Git hub page. Working on this page with phone is not a convenient way to maintain this page. Nonetheless once I receive the necessary resources and tools, I will properly upgrade this page.
+It's a work in progress Github page. Working on this page with phone is not a convenient way to maintain this page. Nonetheless once I receive the necessary resources and tools, I will properly upgrade this page.
 
 # Origin
 
-It's an ancient broken piece of history that has been revived. Despite the very messy history, it's a page that for my research and development convenience exists. Started all the way back in class 12 or more properly in mid to late 2024, I used this Github page mainly to preserve my computer science project works.
+It's an ancient broken piece of history that has been revived. Despite the very messy history, it's a page that for my research and development convenience exists. Started all the way back in class 12 or more precisely in late 2024 to early 2025, I used this Github page mainly to preserve my computer science project works.
 
 # Rebirth
 
@@ -12,7 +12,7 @@ Because of its unfortunate monotonous purpose, it was as useful as a dead leaf i
 
 # Open source library
 
-The new purpose of this page is to serve as an open source library for anyone to access when it comes to my works. Currently I am working on an original model of an advanced Reversible cellular automata. I do plan to upload a Tetris based esolang following this in the new future although the documents will once again as remainder be uploaded only when I get my own PC and laptop otherwise uploading important research documents through a mobile is a nightmare fuel for anyone including myself.
+The new purpose of this page is to serve as an open source library for anyone to access when it comes to my works. Currently I am working on an original family models of an advanced Reversible cellular automata. I do plan to upload a Tetris interface or setup based esolang following this in the new future although the documents will once again as remainder be uploaded only when I get my own PC and laptop otherwise uploading important research documents through a mobile is a nightmare fuel for anyone including myself.
 
 # Conclusion
 
